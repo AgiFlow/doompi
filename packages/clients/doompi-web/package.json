@@ -80,7 +80,7 @@
     "react-dom": "19.3.0",
     "tailwindcss": "4.3.3",
     "vite": "8.3.2",
-    "ws": "8.22.0"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "@agimon-ai/doompi": "workspace:*",
