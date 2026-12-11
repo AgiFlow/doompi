@@ -320,7 +320,7 @@
     "cross-spawn": "7.0.6",
     "gpt-tokenizer": "4.0.0",
     "hono": "4.13.12",
-    "minimatch": "10.2.6",
+    "minimatch": "11.0.10",
     "protobufjs": "8.8.0",
     "rolldown": "1.2.12",
     "tailwindcss": "4.3.3",
